@@ -32,9 +32,9 @@ def weekday(mm: int, dd: int, yyyy: int) -> str:
 
     total += month_offset(mm)
 
-    if is_leap(yyyy) == True and mm = 1 or mm == 2
+    if is_leap(yyyy) == True and mm == 1 or mm == 2:
 
-    date_string = f"{month_name(mm)}, {yyyy}"  # step 8
+        date_string = f"{month_name(mm)}, {yyyy}"  # step 8
 
     return date_string
 
